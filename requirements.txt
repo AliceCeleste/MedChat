@@ -1,0 +1,14 @@
+accelerate
+nltk
+numpy
+pandas
+pillow
+requests
+rouge_score
+bert_score
+evaluate
+tqdm
+transformers
+flash-attn
+peft
+num2words
